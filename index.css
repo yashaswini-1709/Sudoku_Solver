@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+#sudoku-board {
+    display: grid;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+#sudoku-board.hidden, .buttons.hidden, .carousel-navigation.hidden, #solution-info.hidden {
+    display: none;
+}
+
+input[type="number"] {
+    width: 40px;
+    height: 40px;
+    font-size: large;
+    text-align: center;
+}
+
+.grid-input {
+    border: 1px solid #ccc;
+}
+
+.grid-input.user-input {
+    color: rgb(0, 132, 255);
+}
+
+.disabled-user {
+    background-color: #ddd;
+    color: #333;
+}
+
+.carousel-navigation {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#solution-info {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+    margin-bottom: 20px;
+}
